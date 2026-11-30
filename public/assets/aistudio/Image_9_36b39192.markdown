@@ -1,0 +1,207 @@
+---
+name: Civic Forest
+colors:
+  surface: '#fff8f0'
+  surface-dim: '#e4d9c3'
+  surface-bright: '#fff8f0'
+  surface-container-lowest: '#ffffff'
+  surface-container-low: '#fef2dc'
+  surface-container: '#f8edd6'
+  surface-container-high: '#f2e7d1'
+  surface-container-highest: '#ece1cb'
+  on-surface: '#201b0e'
+  on-surface-variant: '#444842'
+  inverse-surface: '#363021'
+  inverse-on-surface: '#fbf0d9'
+  outline: '#747872'
+  outline-variant: '#c4c8c0'
+  surface-tint: '#566155'
+  primary: '#020903'
+  on-primary: '#ffffff'
+  primary-container: '#182218'
+  on-primary-container: '#7f8a7c'
+  inverse-primary: '#becaba'
+  secondary: '#4b654e'
+  on-secondary: '#ffffff'
+  secondary-container: '#cae7ca'
+  on-secondary-container: '#4f6952'
+  tertiary: '#050900'
+  on-tertiary: '#ffffff'
+  tertiary-container: '#182300'
+  on-tertiary-container: '#7d8d58'
+  error: '#ba1a1a'
+  on-error: '#ffffff'
+  error-container: '#ffdad6'
+  on-error-container: '#93000a'
+  primary-fixed: '#dae6d6'
+  primary-fixed-dim: '#becaba'
+  on-primary-fixed: '#141e14'
+  on-primary-fixed-variant: '#3f4a3e'
+  secondary-fixed: '#cdeacd'
+  secondary-fixed-dim: '#b1ceb2'
+  on-secondary-fixed: '#08200e'
+  on-secondary-fixed-variant: '#334d37'
+  tertiary-fixed: '#d8eaad'
+  tertiary-fixed-dim: '#bccd93'
+  on-tertiary-fixed: '#141f00'
+  on-tertiary-fixed-variant: '#3e4c1e'
+  background: '#fff8f0'
+  on-background: '#201b0e'
+  surface-variant: '#ece1cb'
+  parchment-surface: '#F7F3EA'
+  parchment-border: '#DDD1B8'
+  audio-pulse: '#3C6E47'
+  success-leaf: '#285238'
+  alert-ochre: '#B86221'
+  seal-gold: '#8F6B24'
+typography:
+  headline-xl:
+    fontFamily: Source Serif 4
+    fontSize: 40px
+    fontWeight: '600'
+    lineHeight: 48px
+    letterSpacing: -0.01em
+  headline-xl-mobile:
+    fontFamily: Source Serif 4
+    fontSize: 30px
+    fontWeight: '600'
+    lineHeight: 38px
+  headline-lg:
+    fontFamily: Source Serif 4
+    fontSize: 32px
+    fontWeight: '600'
+    lineHeight: 40px
+  headline-lg-mobile:
+    fontFamily: Source Serif 4
+    fontSize: 24px
+    fontWeight: '600'
+    lineHeight: 32px
+  headline-md:
+    fontFamily: Source Serif 4
+    fontSize: 22px
+    fontWeight: '600'
+    lineHeight: 28px
+  body-xl:
+    fontFamily: Public Sans
+    fontSize: 19px
+    fontWeight: '400'
+    lineHeight: 30px
+  body-lg:
+    fontFamily: Public Sans
+    fontSize: 17px
+    fontWeight: '400'
+    lineHeight: 26px
+  body-md:
+    fontFamily: Public Sans
+    fontSize: 15px
+    fontWeight: '400'
+    lineHeight: 22px
+  label-lg:
+    fontFamily: Public Sans
+    fontSize: 16px
+    fontWeight: '600'
+    lineHeight: 20px
+    letterSpacing: 0.01em
+  label-md:
+    fontFamily: Public Sans
+    fontSize: 14px
+    fontWeight: '600'
+    lineHeight: 18px
+    letterSpacing: 0.02em
+  label-sm:
+    fontFamily: Public Sans
+    fontSize: 12px
+    fontWeight: '500'
+    lineHeight: 16px
+    letterSpacing: 0.03em
+rounded:
+  sm: 0.5rem
+  DEFAULT: 1rem
+  md: 1.5rem
+  lg: 2rem
+  xl: 3rem
+  full: 9999px
+spacing:
+  gutter: 1rem
+  gutter-desktop: 1.5rem
+  margin: 1rem
+  margin-desktop: 2.5rem
+  space-xs: 0.25rem
+  space-sm: 0.5rem
+  space-md: 1rem
+  space-lg: 1.5rem
+  space-xl: 2.25rem
+---
+
+## Brand & Style
+
+This design system embodies an earthy, deeply trustworthy, and serene civic-tech ethos. Built to empower vernacular and low-literacy citizens navigating public welfare entitlements, the visual tone departs from cold, intimidating bureaucratic portals in favor of organic warmth, dignified simplicity, and pastoral calm. Inspired by natural forest ecosystems, the aesthetic evokes stability, longevity, and benevolent guardianship.
+
+The interface prioritizes extreme clarity, explainable decision-making, and voice-assisted interactions for citizens speaking Hindi, Marathi, and regional dialects. High-contrast typography paired with tranquil moss and spruce tones eliminates cognitive overload. Tactile interactive surfaces, prominent audio cues, and explicit governmental trust markers ensure users feel safe, respected, and effortlessly guided.
+
+## Colors
+
+The palette draws directly from dense native woodland canopies and sunlit river stones, engineered to provide soothing, high-contrast readability under direct sunlight and on budget mobile displays.
+
+- **Primary (`#182218`)**: Deep Spruce Pine. Used for high-emphasis headlines, dominant action containers, and crisp typographic anchors.
+- **Secondary (`#2E4732`)**: Forest Moss. Applied to interactive navigation, voice-activation buttons, and verified identity banners.
+- **Tertiary (`#768652`)**: Warm Olive Reed. Reserved for audio waveform playback indicators, supportive helper accents, and progressive disclosure toggles.
+- **Neutral (`#EADFC9`)**: Warm Sand Parchment. Provides the foundational tactile canvas, reducing harsh glare typical of pure white screens while maintaining institutional warmth.
+- **Named Accents**:
+  - `parchment-surface` (`#F7F3EA`): High-elevation card background for maximum legibility.
+  - `parchment-border` (`#DDD1B8`): Subtle structural containment lines.
+  - `audio-pulse` (`#3C6E47`): Active listening and speech-synthesis visualization state.
+  - `alert-ochre` (`#B86221`): Humanist, non-hostile notification for missing documentation or pending criteria.
+  - `seal-gold` (`#8F6B24`): Official civic trust stamps, verified departmental badges, and subsidy approval seals.
+
+## Typography
+
+The typography couples the editorial authority of **Source Serif 4** with the institutional legibility of **Public Sans**.
+
+1. **Source Serif 4**: Used for key civic scheme titles, primary eligibility conclusions, and institutional headers. Its generous counters and sturdy serifs ground vernacular translations (Hindi/Marathi) with deep human dignity.
+2. **Public Sans**: Selected for body instructions, form inputs, audio transcriptions, and interactive controls. Its open apertures and balanced metrics preserve maximum legibility across varied reading proficiencies, lower-grade mobile screen resolutions, and complex multi-script conjuncts.
+
+Body copy defaults to slightly enlarged metrics (`body-lg` at 17px/26px) with generous line heights to accommodate non-Latin diacritics and matras smoothly without clipping.
+
+## Layout & Spacing
+
+Layouts adhere to a fluid 12-column grid on desktop/tablet interfaces and a strict, distraction-free 4-column system on mobile devices. The rhythm accommodates single-task-per-screen flows tailored for citizens who prefer guided, step-by-step welfare navigation.
+
+- **Mobile (<640px)**: 4 columns, 16px margins, 16px gutters. Large tap targets (minimum 52px height) align vertically to promote thumb reachability.
+- **Tablet (641px–1024px)**: 8 columns, 24px margins, 20px gutters. Audio prompts and conversational transcripts settle into comfortable central columns.
+- **Desktop (>1024px)**: 12 columns, max-width constrained to 1180px with 40px outer margins to maintain intimate editorial line lengths for documents and criteria checklists.
+
+## Elevation & Depth
+
+Visual depth is achieved through tactile, low-contrast physical stratification rather than synthetic drop shadows.
+
+- **Tonal Layers**: The canvas rests on warm neutral parchment (`#EADFC9`). Cards, forms, and dialogue bubbles occupy an elevated, bleached parchment plane (`#F7F3EA`), bounded by crisp 1px borders in `#DDD1B8`.
+- **Soft Ambient Underlay**: Where elevation is functionally essential (e.g., active listening bars, persistent sticky audio triggers), an ultra-diffused, earthy ambient shadow is applied: `0 8px 24px -4px rgba(24, 34, 24, 0.08)`.
+- **Physical Debossing**: Inactive form inputs and waveform tracks use inset subtle boundaries that feel physically pressed into the page, reinforcing intuitive affordance for low-literacy users.
+
+## Shapes
+
+The design system employs a soft, pill-shaped geometry (`roundedness: 3`). Fully rounded radii (pills) are consistently used for status indicators, voice command interactions, audio badges, and actionable buttons. 
+
+Structural containers and document cards utilize `rounded-xl` (48px / 3rem) or `rounded-lg` (32px / 2rem) corner treatments. This organic, river-pebble curve eliminates intimidating administrative sharpness, establishing an inviting, tactile environment that feels safe to touch and explore.
+
+## Components
+
+### Buttons & Voice Triggers
+- **Primary Action**: Pill-shaped (`rounded-full`), minimum 56px height. Deep spruce `#182218` background with crisp `#F7F3EA` typography and a prominent left-aligned icon.
+- **Voice-First Floating Trigger**: Circular 64px button anchored to the bottom right or centered bottom bar. Employs forest moss `#2E4732` with an animated concentric pulse ring (`#3C6E47`) to signal real-time speech capture in regional languages.
+- **Secondary Audio Playback**: Pill-shaped neutral button with an embedded speaker icon (`#EADFC9` fill, `#182218` text) accompanying every critical text section to enable immediate read-aloud support.
+
+### Trust Seals & Status Pills
+- **Official Seal Badge**: Emblems bearing municipal/state marks styled with a double border (1px solid `#8F6B24` around a 2px offset). Paired with bold serif labels guaranteeing scheme provenance and data privacy.
+- **Status Pills**: Compact pills (`rounded-full`, 32px height) with unmistakable iconography:
+  - *Eligible / Ready*: Pale moss background with `#285238` text and a solid check circle.
+  - *Under Review*: Soft ochre background with `#B86221` text and an hourglass glyph.
+  - *Action Needed*: `#F7F3EA` background with a solid `#B86221` perimeter border.
+
+### Scheme Cards & Explainer Panels
+- **Entitlement Card**: High-contrast `#F7F3EA` background with a 1px `#DDD1B8` border and 24px internal padding. Features a dual-script header (e.g., Marathi/Hindi with English subtitle), a prominent rupee allocation tag, and a 1-click audio breakdown button.
+- **Criteria Checklist**: Visual checklist cards using large, tactile radio/checkbox markers (minimum 28px square with rounded corners) indicating requirement states via clean organic green ticks rather than generic digital checkboxes.
+
+### Audio Waveform Visualizers
+- Integrated voice assistant panel featuring vertical rounded bars that react to speech amplitude. Bars transition dynamically from muted olive (`#768652`) to vibrant foliage green (`#3C6E47`), providing immediate, reassuring feedback that user speech is actively registered.

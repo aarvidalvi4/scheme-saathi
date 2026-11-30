@@ -1,0 +1,10 @@
+{
+  "name": "Scheme Saathi",
+  "description": "A serene, voice-assisted vernacular public welfare and entitlement navigator built with the Civic Forest design system.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

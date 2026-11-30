@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Source Serif 4", "Noto Sans Devanagari", Georgia, serif;
+  --font-sans: "Public Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+
+  --color-spruce: #182218;
+  --color-spruce-deep: #020903;
+  --color-moss: #2E4732;
+  --color-olive-reed: #768652;
+  --color-sand-parchment: #EADFC9;
+  --color-canvas-warm: #FFF8F0;
+  --color-parchment-surface: #F7F3EA;
+  --color-parchment-low: #FEF2DC;
+  --color-parchment-dim: #E4D9C3;
+  --color-parchment-border: #DDD1B8;
+  --color-ink: #201B0E;
+  --color-ink-muted: #444842;
+  --color-audio-pulse: #3C6E47;
+  --color-success-leaf: #285238;
+  --color-success-bg: #DAE6D6;
+  --color-alert-ochre: #B86221;
+  --color-alert-bg: #F6E6D4;
+  --color-seal-gold: #8F6B24;
+}
+
+@layer base {
+  html {
+    background-color: #FFF8F0;
+    color: #201B0E;
+    font-family: "Public Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: #FFF8F0;
+    color: #201B0E;
+    margin: 0;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Source Serif 4", "Noto Sans Devanagari", Georgia, serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.ambient-elevation {
+  box-shadow: 0 8px 24px -4px rgba(24, 34, 24, 0.08);
+}
+
+.debossed-well {
+  background-color: #F2E7D1;
+  box-shadow: inset 0 1px 2px rgba(24, 34, 24, 0.08);
+  border: 1px solid #DDD1B8;
+}
+
+.official-seal-frame {
+  border: 1px solid #8F6B24;
+  outline: 1px solid #8F6B24;
+  outline-offset: 3px;
+}
+
+@keyframes waveformBounce {
+  0%, 100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.waveform-bar-active {
+  animation: waveformBounce 0.85s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+@keyframes voiceRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+}
+
+.voice-pulse-ring {
+  animation: voiceRing 1.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .waveform-bar-active,
+  .voice-pulse-ring {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  header,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background-color: #FFFFFF !important;
+  }
+}
